@@ -1,36 +1,36 @@
 # Lucas / GoldenArtificialLight
 
-## Sobre mim
-Olá! Meu nome é Lucas e eu sou estudante da área de tecnologia. Atualmente estou em processo de descoberta e ainda não tenho um ramo fixo, mas procuro aprender sobre tudo e mais um pouco. Estou particularmente interessado em Sistemas Operacionais, Computação Gráfica, DSP com foco em áudio e Desenvolvimento de Jogos.
+🇧🇷 Desenvolvedor de jogos amador
+🇺🇸 Amateur game developer
 
-
-
-## Linguagens
-
-Não possuo domínio em nenhuma linguagem, no entanto gosto de usar linguagens de baixo nível (C, C++, Assembly e a mais moderna Rust), linguagens de scripting para SOs (batch, powershell e bash), linguagens de shader (GLSL), e linguagens de propósito geral (atualmente focando em C#)
-
-### Posso me virar
+### Posso me virar  |  I can manage
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![BashScript](https://img.shields.io/badge/bash%20script-0101?style=for-the-badge&logo=gnubash&logoColor=%23FFFFFF&labelColor=%23000000)
+![GDScript](https://img.shields.io/badge/gdscript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
+
+
+### Enferrujadas  |  Rusty
+
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Batch](https://img.shields.io/badge/Batch-000000?style=for-the-badge&logoColor=white)
-![BashScript](https://img.shields.io/badge/bash%20script-0101?style=for-the-badge&logo=gnubash&logoColor=%23FFFFFF&labelColor=%23000000)
 
-### Sei o básico
+
+### Sei o básico  |  I know the basics
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![GDScript](https://img.shields.io/badge/gdscript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 ![SuperCollider](https://img.shields.io/badge/SuperCollider-white?style=for-the-badge&logo=SuperCollider&labelColor=yellow)
 
 
-### Futuramente
+### Em algum momento  |  Sometime...
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![GLSL](https://img.shields.io/badge/GLSL-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
 ![Powershell](https://img.shields.io/badge/Powershell-00329C?style=for-the-badge&logoColor=white)
 
-### Um leve flerte
+
+### Um leve flerte  |  A tiny flirt
 
 ![Haskell](https://img.shields.io/badge/Haskell-5e5086?style=for-the-badge&logo=haskell&logoColor=white)
 
