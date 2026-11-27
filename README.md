@@ -20,8 +20,7 @@
 ### Sei o básico  |  I know the basics
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![SuperCollider](https://img.shields.io/badge/SuperCollider-white?style=for-the-badge&logo=SuperCollider&labelColor=yellow)
-
+![Lua](https://img.shields.io/badge/Lua-0011CC?style=for-the-badge&logo=Lua&logoColor=white)
 
 ### Em algum momento  |  Sometime...
 
