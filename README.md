@@ -1,4 +1,4 @@
-# Lucas / GoldenArtificialLight
+# Luke / GoldenArtificialLight
 
 🇧🇷 Desenvolvedor de jogos amador
 🇺🇸 Amateur game developer
